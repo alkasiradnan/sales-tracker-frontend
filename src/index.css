@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Enable manual dark mode in Tailwind v4 */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Smooth theme transition */
+html {
+  transition: background-color .3s ease, color .3s ease;
+}
+
